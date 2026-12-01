@@ -1,6 +1,6 @@
 # Hi
 
-Welcome to my GitHub profile! I'm a Data Engineer who loves building impactful analytical solutions. I enjoy learning new technologies and collaborating on innovative projects.
+Welcome to my GitHub profile! I'm a Data & AI Engineer who loves building impactful analytical solutions. I enjoy learning new technologies and collaborating on innovative projects.
 
 ---
 
